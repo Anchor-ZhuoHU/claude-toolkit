@@ -1,0 +1,6 @@
+{
+  "name": "draw",
+  "version": "0.1.0",
+  "description": "Excalidraw diagrams for Claude Code: a skill and the MCP server that draws, reads, renders and annotates .excalidraw files.",
+  "license": "MIT"
+}

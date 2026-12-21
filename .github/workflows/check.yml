@@ -1,0 +1,27 @@
+name: check
+on: [push, workflow_dispatch]
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, python: '3.9' }
+          - { os: windows-latest, python: '3.14' }
+          - { os: ubuntu-latest, python: '3.14', browser: /usr/bin/google-chrome }
+    runs-on: ${{ matrix.os }}
+    env:
+      EXCALIDRAW_MCP_CHROME: ${{ matrix.browser }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: a folder/draw
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python "a folder/draw/server/check.py" drawings
+      - uses: actions/upload-artifact@v7
+        with:
+          name: drawings-${{ matrix.os }}-${{ matrix.python }}
+          path: drawings
