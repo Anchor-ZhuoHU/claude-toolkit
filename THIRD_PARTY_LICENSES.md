@@ -4,17 +4,17 @@
 
 | Source | Used in | Copyright | License |
 | --- | --- | --- | --- |
-| [excalidraw](https://github.com/excalidraw/excalidraw) | `server/excalidraw_render.py`, `server/excalidraw_build.py` | Copyright (c) 2020 Excalidraw | MIT |
-| [rough.js](https://github.com/rough-stuff/rough) | `server/roughpy.py`, `server/hachure.py` | Copyright (c) 2019 Preet Shihn | MIT |
-| [hachure-fill](https://github.com/pshihn/hachure-fill) | `server/hachure.py` | Copyright (c) 2023 Preet Shihn | MIT |
-| [path-data-parser](https://github.com/pshihn/path-data-parser) | `server/roughpy.py` | Copyright (c) 2020 Preet Shihn | MIT |
-| [points-on-curve, points-on-path](https://github.com/pshihn/bezier-points) | `server/roughpy.py` | Copyright (c) 2020 Preet Shihn | MIT |
+| [excalidraw](https://github.com/excalidraw/excalidraw) | `skills/draw/server/excalidraw_render.py`, `skills/draw/server/excalidraw_build.py` | Copyright (c) 2020 Excalidraw | MIT |
+| [rough.js](https://github.com/rough-stuff/rough) | `skills/draw/server/roughpy.py`, `skills/draw/server/hachure.py` | Copyright (c) 2019 Preet Shihn | MIT |
+| [hachure-fill](https://github.com/pshihn/hachure-fill) | `skills/draw/server/hachure.py` | Copyright (c) 2023 Preet Shihn | MIT |
+| [path-data-parser](https://github.com/pshihn/path-data-parser) | `skills/draw/server/roughpy.py` | Copyright (c) 2020 Preet Shihn | MIT |
+| [points-on-curve, points-on-path](https://github.com/pshihn/bezier-points) | `skills/draw/server/roughpy.py` | Copyright (c) 2020 Preet Shihn | MIT |
 
 ## Fonts
 
 Both are unmodified subset files from the excalidraw repository (`packages/excalidraw/fonts/`).
 
-**Comic Shanns** (`server/fonts/ComicShanns-*.woff2`), MIT:
+**Comic Shanns** (`skills/draw/server/fonts/ComicShanns-*.woff2`), MIT:
 
 - Copyright (c) 2018 Shannon Miwa
 - Copyright (c) 2023 Jesus Gonzalez
@@ -22,7 +22,7 @@ Both are unmodified subset files from the excalidraw repository (`packages/excal
 - Copyright (c) 2024 Fini Jastrow
 - Copyright (c) 2024 Kyle Beechly
 
-**Excalifont** (`server/fonts/Excalifont-latin.woff2`), [SIL Open Font License 1.1](https://plus.excalidraw.com/excalifont):
+**Excalifont** (`skills/draw/server/fonts/Excalifont-latin.woff2`), [SIL Open Font License 1.1](https://plus.excalidraw.com/excalifont):
 
 - Copyright (c) 2024 by Excalidraw
 

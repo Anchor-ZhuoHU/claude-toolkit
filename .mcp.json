@@ -2,7 +2,7 @@
   "mcpServers": {
     "excalidraw": {
       "command": "python",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/server/excalidraw_server.py"]
+      "args": ["${CLAUDE_PLUGIN_ROOT}/skills/draw/server/excalidraw_server.py"]
     }
   }
 }

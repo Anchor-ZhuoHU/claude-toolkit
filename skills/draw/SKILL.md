@@ -51,7 +51,7 @@ Draw whenever a picture is clearer than prose, without waiting to be asked. The 
 
 Only a PNG comes back to you as an image. An SVG render returns just its path, so render a PNG when you need to check a layout yourself. On a machine without a browser, a PNG request writes an SVG instead and the reply says so. Renders leave out images, frames and uncommon arrowheads. The `.excalidraw` file itself keeps everything.
 
-**If these tools are missing**, ask the user to open `/mcp`, where the server is listed as `plugin:draw:excalidraw`. Usual causes: the session started before the skill was installed, Python is not on the PATH, or the organization blocks plugins or MCP servers. Run `server/check.py` from this skill's folder with Python: it names the problem. The README in the same folder covers the blocked case. Until it works, use the Mermaid fallback below.
+**If these tools are missing**, ask the user to open `/mcp`, where the server is listed as `plugin:toolkit:excalidraw`. Usual causes: the session started before the skill was installed, Python is not on the PATH, or the organization blocks plugins or MCP servers. Run `check.py`, two folders above this file, with Python: it names the problem. The README next to it covers the blocked case. Until it works, use the Mermaid fallback below.
 
 ### Where files go
 

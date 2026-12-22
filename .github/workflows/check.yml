@@ -16,11 +16,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          path: a folder/draw
+          path: a folder/toolkit
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python }}
-      - run: python "a folder/draw/server/check.py" drawings
+      - run: python "a folder/toolkit/check.py" drawings
       - uses: actions/upload-artifact@v7
         with:
           name: drawings-${{ matrix.os }}-${{ matrix.python }}
